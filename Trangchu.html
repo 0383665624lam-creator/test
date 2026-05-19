@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Hành Trình Bí Mật</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- Màn 1 -->
+      <div id="screen1">
+        <h1>Màn 1 - Đăng Nhập</h1>
+
+        <input type="text" id="name" placeholder="Nhập tên" />
+        <input type="number" id="age" placeholder="Nhập tuổi" />
+
+        <br />
+
+        <button onclick="checkInfo()">Tiếp Tục</button>
+
+        <p id="error"></p>
+      </div>
+
+      <!-- Màn 2 -->
+      <div id="screen2" class="hidden">
+        <h1>Màn 2 - Trò Chơi</h1>
+
+        <p>Đoán đúng số từ 1 đến 5 để chiến thắng!</p>
+
+        <div class="number">?</div>
+
+        <input type="number" id="guess" placeholder="Nhập số" />
+
+        <br />
+
+        <button onclick="playGame()">Đoán</button>
+
+        <p id="gameResult"></p>
+      </div>
+
+      <!-- Màn 3 -->
+      <div id="screen3" class="hidden">
+        <h1>Màn 3 - Âm Nhạc</h1>
+
+        <p>Thưởng thức bài nhạc nhé 🎵</p>
+
+        <audio controls autoplay>
+          <source src="ms/binhyen.mp3" type="audio/mpeg" />
+        </audio>
+
+        <br /><br />
+
+        <button onclick="nextScreen()">Qua Màn 4</button>
+      </div>
+
+      <!-- Màn 4 -->
+      <div id="screen4" class="hidden">
+        <h1>Màn 4 - CPhần Thưởng</h1>
+
+        <img src="ms/OIP.jpg" alt="Ảnh" />
+
+        <div class="final">Bạn đúng tuyệt vời lắm ✨</div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
